@@ -1,2 +1,2 @@
-# dabble_bot_v2
-New dabble bot project fine-tuned with phonetic representations
+# DabbleBot
+NLP adventure to fine-tune GPT2 to produce plausible sounding definitions for obscure or imaginary English words ala the boardgame "Dictionary Dabble"
